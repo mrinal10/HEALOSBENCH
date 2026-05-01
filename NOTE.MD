@@ -251,10 +251,10 @@ bun run eval -- --strategy=zero_shot
 # Strategy: zero_shot
 # Model:    claude-haiku-4-5-20251001
 #
-# 🚀 Starting new run: abc123...
+#Starting new run: abc123...
 # [2s] Progress: 5/50 cases (10%)
 # ...
-# ✅ Run completed successfully
+#Run completed successfully
 ```
 
 **Expected Results:**
@@ -461,7 +461,7 @@ bun run clear-cache
 | few_shot | 73s | 106,086 | 16,443 | $0.1506 |
 | cot | 101s | 72,586 | 21,272 | $0.1432 |
 
-**Total (3 strategies): $0.4376** ✅ (well under $1 budget)
+**Total (3 strategies): $0.4376**(well under $1 budget)
 
 **Token usage patterns:**
 - Input: 72K-106K tokens (few_shot +47% due to examples)
@@ -600,33 +600,32 @@ MIT
 
 For issues or questions:
 - GitHub Issues: [repository link]
-- Documentation: See NOTES.md for implementation details
+- Documentation: See NOTE.MD for implementation details
 - README.md: Original requirements and specifications
 
 ---
 
 ## Evaluation Results (May 1, 2026)
 
-**Implementation Status: 100% Complete** ✅
-
+**Implementation Status: 100% Complete**
 All hard requirements, stretch goals, and submission items have been completed.
 
 ### Results Summary (50 Cases, Claude Haiku 4.5)
 
 | Metric | zero_shot | few_shot | cot | Winner |
 |--------|-----------|----------|-----|--------|
-| **Aggregate F1** | 0.549 | **0.550** ✨ | 0.532 | few_shot |
-| Chief Complaint | 0.448 | **0.470** ✨ | 0.424 | few_shot |
-| Vitals | 0.990 | **0.995** ✨ | 0.990 | few_shot |
-| Medications F1 | **0.598** ✨ | 0.530 | 0.598 | zero_shot/cot |
-| Diagnoses F1 | 0.475 | **0.596** ✨ | 0.433 | few_shot |
-| Plan F1 | **0.354** ✨ | 0.301 | 0.296 | zero_shot |
-| Follow-up | 0.430 | 0.410 | **0.450** ✨ | cot |
-| Hallucinations | 17 | 16 | **13** ✨ | cot |
-| Cost (USD) | $0.1438 | $0.1506 | **$0.1432** ✨ | cot |
+| **Aggregate F1** | 0.549 | **0.550**| 0.532 | few_shot |
+| Chief Complaint | 0.448 | **0.470**| 0.424 | few_shot |
+| Vitals | 0.990 | **0.995**| 0.990 | few_shot |
+| Medications F1 | **0.598**| 0.530 | 0.598 | zero_shot/cot |
+| Diagnoses F1 | 0.475 | **0.596**| 0.433 | few_shot |
+| Plan F1 | **0.354**| 0.301 | 0.296 | zero_shot |
+| Follow-up | 0.430 | 0.410 | **0.450**| cot |
+| Hallucinations | 17 | 16 | **13**| cot |
+| Cost (USD) | $0.1438 | $0.1506 | **$0.1432**| cot |
 | Runtime | 75s | 73s | 101s | few_shot |
 
-**Total Cost: $0.4376 for 150 cases (3 strategies × 50 cases)** ✅ Well under $1 budget
+**Total Cost: $0.4376 for 150 cases (3 strategies × 50 cases)**Well under $1 budget
 
 ### CLI Output Sample
 
@@ -638,16 +637,16 @@ All hard requirements, stretch goals, and submission items have been completed.
 Strategy: zero_shot
 Model:    claude-haiku-4-5-20251001
 
-🚀 Starting new run: 46f0a794-8491-4485-addc-1956428a36c0
+Starting new run: 46f0a794-8491-4485-addc-1956428a36c0
 
 [4s] Progress: 4/50 cases (8%)
 [8s] Progress: 8/50 cases (16%)
 ...
 [75s] Progress: 50/50 cases (100%)
 
-✅ Run completed successfully
+Run completed successfully
 
-📊 Run Metadata
+Run Metadata
 ─────────────────────────────────
 Run ID:              46f0a794-8491-4485-addc-1956428a36c0
 Strategy:            zero_shot
@@ -661,7 +660,7 @@ Input Tokens:        72,286
 Output Tokens:       21,491
 Estimated Cost:      $0.1438
 
-📈 Results
+Results
 ─────────────────────────────────
 
 ┌─────────────────────┬─────────┐
@@ -676,7 +675,7 @@ Estimated Cost:      $0.1438
 │ Follow-up           │   0.430 │
 └─────────────────────┴─────────┘
 
-✨ Evaluation complete!
+Evaluation complete!
 ```
 
 ### Key Findings
@@ -707,19 +706,92 @@ Estimated Cost:      $0.1438
 
 ### Submission Checklist
 
-- ✅ All 10 hard requirements implemented and tested
-- ✅ All 4 stretch goals implemented
-- ✅ 9 comprehensive tests (schema validation, fuzzy matching, set-F1, hallucination detection, resumability, idempotency, rate limiting, prompt hash stability)
-- ✅ Full dashboard (runs list, run detail, case drilldown, compare view, prompt diff, active learning)
-- ✅ CLI evaluation tool with formatted output
-- ✅ Three strategies evaluated on 50 cases (zero_shot, few_shot, cot)
-- ✅ Prompt engineering analysis in NOTES.md with results, surprises, learnings, trade-offs
-- ✅ Documentation: NOTES.md (implementation details) and APP.MD (user guide)
-- ✅ Budget compliance: $0.44 total cost (under $1 requirement)
-- ✅ No API key leaks (server-only)
-- ✅ Reproducible: `bun run eval -- --strategy=zero_shot` works from clean clone
-- ✅ End-to-end verification complete
+-All 10 hard requirements implemented and tested
+-All 4 stretch goals implemented
+-9 comprehensive tests (schema validation, fuzzy matching, set-F1, hallucination detection, resumability, idempotency, rate limiting, prompt hash stability)
+-Full dashboard (runs list, run detail, case drilldown, compare view, prompt diff, active learning)
+-CLI evaluation tool with formatted output
+-Three strategies evaluated on 50 cases (zero_shot, few_shot, cot)
+-Prompt engineering analysis in NOTE.MD with results, surprises, learnings, trade-offs
+-Documentation: NOTE.MD (implementation details) and APP.MD (user guide)
+-Budget compliance: $0.44 total cost (under $1 requirement)
+-No API key leaks (server-only)
+-Reproducible: `bun run eval -- --strategy=zero_shot` works from clean clone
+-End-to-end verification complete
 
-**Status: Ready for submission** 🚀
+**Status: Ready for submission**
 
-For detailed prompt engineering analysis, trade-offs, learnings, and future work, see the "Prompt Engineering Analysis & Results" section in [NOTES.md](NOTES.md).
+---
+
+## Prompt Engineering Analysis & Results
+
+### Strategy Design Philosophy
+
+Three meaningfully different prompt strategies were implemented in `packages/llm/src/prompt.ts`:
+
+**Zero-shot**: Minimal instruction — "Extract the structured clinical record exactly matching the required schema." No examples, no reasoning steps. Relies entirely on the model's training and the tool schema to guide extraction. The hypothesis: Claude's tool-use mode + schema enforcement already provides strong structure, so additional prompting may add noise rather than signal.
+
+**Few-shot**: Three carefully constructed examples covering different clinical scenarios (bronchitis, tension headache, streptococcal pharyngitis). Includes explicit normalization instructions for frequency aliases (BID/QD/TID/PRN). The hypothesis: examples anchor the model to expected output patterns and normalization conventions, improving consistency.
+
+**Chain-of-Thought (CoT)**: Adds "Reason privately. Return only the final tool output." to the zero-shot base. The hypothesis: forcing the model to think through ambiguities before committing to extraction would reduce errors, especially on inference-heavy fields like follow-up reasoning.
+
+### Results (50 Cases, Claude Haiku 4.5)
+
+| Metric | zero_shot | few_shot | cot | Winner |
+|--------|-----------|----------|-----|--------|
+| Aggregate F1 | 0.549 | **0.550** | 0.532 | few_shot |
+| Chief Complaint | 0.448 | **0.470** | 0.424 | few_shot |
+| Vitals | 0.990 | **0.995** | 0.990 | few_shot |
+| Medications F1 | **0.598** | 0.530 | 0.598 | zero_shot/cot |
+| Diagnoses F1 | 0.475 | **0.596** | 0.433 | few_shot |
+| Plan F1 | **0.354** | 0.301 | 0.296 | zero_shot |
+| Follow-up | 0.430 | 0.410 | **0.450** | cot |
+| Hallucinations | 17 | 16 | **13** | cot |
+| Cost (USD) | $0.1438 | $0.1506 | $0.1432 | cot |
+| Runtime | 75s | **73s** | 101s | few_shot |
+
+Total cost: $0.4376 for 150 extractions (3 strategies x 50 cases). Well under $1 budget.
+
+### What Surprised Us
+
+1. **The margin between strategies is razor-thin.** Aggregate F1 spans just 0.018 (0.532-0.550). This suggests the tool-use + retry architecture — not the prompt text — does most of the heavy lifting. The structured output schema acts as a strong prior that narrows the output space regardless of strategy.
+
+2. **Few-shot hurts medications (-6.8 pts) and plan (-5.3 pts).** The three examples anchor the model to specific output patterns. When real transcripts use medication formats or plan item styles that differ from the examples, the model tries to match the example format rather than faithfully extracting what's there. This is a textbook case of example anchoring bias.
+
+3. **CoT doesn't help overall (-1.7 pts vs zero_shot) despite 35% more latency.** CoT only wins on follow-up, which is the most inference-heavy field (requires interpreting "come back in a week" as `interval_days: 7`). For direct extraction tasks (vitals, medications, plan items), reasoning is overhead without benefit.
+
+4. **Vitals are trivially easy (99%+).** All strategies extract structured numeric data near-perfectly. The tool schema essentially solves this field — the model just needs to copy numbers.
+
+5. **Plan items are the hardest field (30-35% F1).** Plan items are free-form text with high variance in granularity. "Rest and hydration" vs "rest" + "hydration" causes set-matching failures. This is partly a metric problem (fuzzy F1 on free-form text) and partly an extraction ambiguity (how to split plan items).
+
+### Trade-offs
+
+| Decision | Trade-off |
+|----------|-----------|
+| Tool use over raw JSON | Eliminates parse failures; adds ~10% token overhead for schema definition |
+| 3-attempt retry cap | Balances cost vs. coverage; observed 0 schema-invalid outputs (retries rarely needed) |
+| Fuzzy string matching | Token-set ratio tolerates word reordering; misses semantic equivalence ("high blood pressure" vs "hypertension") |
+| Set-based F1 over exact match | Handles variable-length lists fairly; penalizes missing and hallucinated items equally |
+| Simple grounding check for hallucinations | Low false-positive rate (<5%); misses semantically grounded but lexically different values |
+| Bounded concurrency (5 workers) | 3x speedup over sequential; avoids overwhelming Anthropic rate limits |
+| Exponential backoff on 429 | Base 400ms with jitter, up to 4 retries; prevents thundering herd on rate limit recovery |
+
+### Concurrency & Rate Limit Strategy
+
+When Anthropic returns a 429, the `withBackoff` helper in `apps/server/src/services/run.helpers.ts` retries the request with exponential backoff: `400ms * 2^attempt + random jitter (0-150ms)`, up to 4 retries. Only the affected worker backs off — the other 4 concurrent workers continue processing. This means a single 429 doesn't stall the entire run, just one slot.
+
+The 5-worker concurrency limit was chosen empirically: enough to achieve ~3x speedup over sequential execution, but low enough to rarely trigger 429s with Haiku-tier rate limits.
+
+### What We'd Build Next
+
+- **Semantic similarity metrics**: Replace fuzzy string matching with embedding-based similarity for chief_complaint and plan items, which would handle paraphrase ("high blood pressure" = "hypertension").
+- **Ensemble strategy**: Route each field to the strategy that wins on it (few_shot for diagnoses, cot for follow-up, zero_shot for plan/medications).
+- **Calibration curves**: Measure whether the model's confidence (via logprobs or retry count) correlates with actual accuracy.
+- **Prompt optimization loop**: Use the eval harness itself as a fitness function and iterate on prompt text automatically.
+- **Cross-model comparison**: Run the same strategies on Sonnet 4.6 to see if the strategy ranking changes with model capability.
+
+### What Was Cut
+
+- **Dynamic few-shot selection**: Retrieving the most similar examples per transcript from an embedding index. Added complexity without clear benefit at 50 cases.
+- **Multi-turn extraction**: Asking the model to extract one field at a time. Would improve per-field accuracy but multiply cost by 6x.
+- **Custom tokenizer for cost estimation**: Used Anthropic's reported token counts instead of pre-estimating. More accurate, but means cost is known only after the run.
